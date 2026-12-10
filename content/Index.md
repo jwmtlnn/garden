@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2025-03-07T20:43:02.805Z
-modified: 2026-12-10T17:05:03.463Z
+modified: 2026-12-10T18:38:57.008Z
 ---
 
 ## Welcome! 🌱
@@ -52,15 +52,11 @@ All of this is managed in a personal knowledge base system called [Obsidian](htt
 > <p xmlns:cc="http://creativecommons.org/ns#" >Unless otherwise stated, contents of this work © 2025 onwards is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-SA 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt=""></a></p>
 
 > ```bibtex
-> ```
-
-@online{matilainenUnboxingRDI,
-type = {Digital garden},
-title = {Unboxing the {{RDI}} from innovation systems},
-author = {Matilainen, Janne W.},
-url = {https://jwmtlnn.github.io/garden/},
-urldate = {YYYY-MM-DD}
-}
-
-> ```
+> @online{matilainenUnboxingRDI,
+> type = {Digital garden},
+> title = {Unboxing the {{RDI}} from innovation systems},
+> author = {Matilainen, Janne W.},
+> url = {https://jwmtlnn.github.io/garden/},
+> urldate = {YYYY-MM-DD}
+> }
 > ```
