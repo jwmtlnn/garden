@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-10-21T12:02:41.884Z
-modified: 2026-11-22T10:55:58.363Z
+modified: 2026-12-10T16:51:01.861Z
 ---
 
 # From Leximappe to LightRAG: Configuring a Thick Machine for Actor-Network Theory and Praxiographic Inquiry
@@ -11,6 +11,18 @@ modified: 2026-11-22T10:55:58.363Z
 > [!attention] Preprint v1.0 (2026-11-18) [hal-05871394](https://hal.science/view/index/docid/5871394)
 
 > [!quote] CC-BY-NC 4.0
+
+> ```bibtex
+> @unpublished{matilainenFromLeximappeLightRAG2026,
+>   author    = {Matilainen, Janne W.},
+>   title     = {From {Leximappe} to {LightRAG}: Configuring a thick machine for actor-network theory and praxiographic inquiry},
+>   year      = {2026},
+>   type      = {Preprint},
+>   publisher = {HAL},
+>   url       = {https://hal.science/hal-05871394},
+>   hal_id    = {hal-05871394}
+> }
+> ```
 
 > [!contact] Janne W. Matilainen
 > University of Lapland / Lapland University of Applied Sciences

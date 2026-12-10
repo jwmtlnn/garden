@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2025-03-07T20:43:02.805Z
-modified: 2026-11-22T15:50:10.982Z
+modified: 2026-12-10T17:05:03.463Z
 ---
 
 ## Welcome! 🌱
@@ -22,20 +22,20 @@ All of this is managed in a personal knowledge base system called [Obsidian](htt
 > [!tip] Currently working on:
 >
 > - Revising the research plan
-> - Grant applications
 > - Literature survey, for
 >   - Framework design
 >   - Methods design
 > - Pseudonymization
+> - Year 2027's work is backed by a grant from [Liikesivistysrahasto](https://www.lsr.fi/en/)
 
 > [!caution] Caution
 > The functionalities of this website are not perfect. Translating from Obsidian flavoured Markdown to HTML (with all the third-party plugins that i use) does not mirror my Vault perfectly. I focus on content, but will gladly hear of any hiccups in the user interface. Main problems are:
 >
 > - Citations using Pandoc citation keys have their technical restrictions and might not be presented in the most conventional or human-readable format.
-> - Site's layout has it's quirks, for example mobile device accessibility is not good and listings may have unnecessary line breaks.
+> - Site's layout has it's quirks, for example mobile device accessibility might not be good.
 > - Schedules written in [Markwhen](https://markwhen.com/) do not work in web view.
 
-> [!quote] Contact
+> [!info] Contact
 > The purpose of this site is to promote open science, -source and -access, so i welcome any comments, questions, suggestions etc. from all grounds.
 >
 > **Janne W. Matilainen**
@@ -44,4 +44,23 @@ All of this is managed in a personal knowledge base system called [Obsidian](htt
 > 66°28'51"N 25°43'18"E
 > janne.matilainen@lapinamk.fi
 
-<p xmlns:cc="http://creativecommons.org/ns#" >Unless otherwise stated, contents of this work © 2025 onwards is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-SA 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt=""></a></p>
+> [!cite] How to cite
+> This site is an open, evolving research workspace containing working notes. Because notes are revised over time, please include a retrieval date when citing.
+>
+> Matilainen, J. W. (n.d.). _Unboxing the RDI from innovation systems_ \[Digital garden]. Retrieved Month Day, Year, from https://jwmtlnn.github.io/garden/
+>
+> <p xmlns:cc="http://creativecommons.org/ns#" >Unless otherwise stated, contents of this work © 2025 onwards is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-SA 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1" alt=""><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1" alt=""></a></p>
+
+> ```bibtex
+> ```
+
+@online{matilainenUnboxingRDI,
+type = {Digital garden},
+title = {Unboxing the {{RDI}} from innovation systems},
+author = {Matilainen, Janne W.},
+url = {https://jwmtlnn.github.io/garden/},
+urldate = {YYYY-MM-DD}
+}
+
+> ```
+> ```
